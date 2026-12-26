@@ -1,0 +1,39 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- ~/Desktop/LR02/lab02-knowledge/kb-agent/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: ~/Desktop/LR02/lab02-knowledge/kb-agent
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collecting ... collected 29 items
+
+tests/test_loop.py::test_search_read_finish PASSED                       [  3%]
+tests/test_loop.py::test_unknown_action_is_rejected_and_vault_unchanged PASSED [  6%]
+tests/test_loop.py::test_repeated_search_is_rejected PASSED              [ 10%]
+tests/test_loop.py::test_max_steps PASSED                                [ 13%]
+tests/test_loop.py::test_invalid_decisions[decision0] PASSED             [ 17%]
+tests/test_loop.py::test_invalid_decisions[decision1] PASSED             [ 20%]
+tests/test_loop.py::test_invalid_decisions[decision2] PASSED             [ 24%]
+tests/test_loop.py::test_invalid_decisions[decision3] PASSED             [ 27%]
+tests/test_loop.py::test_optional_tag_may_be_null PASSED                 [ 31%]
+tests/test_loop.py::test_invalid_json_is_rejected PASSED                 [ 34%]
+tests/test_store.py::test_index_then_search PASSED                       [ 37%]
+tests/test_store.py::test_incremental_reindex PASSED                     [ 41%]
+tests/test_store.py::test_tag_filter PASSED                              [ 44%]
+tests/test_store.py::test_embedder_mismatch_is_detected PASSED           [ 48%]
+tests/test_tools.py::test_search_returns_fragments_with_sources PASSED   [ 51%]
+tests/test_tools.py::test_threshold_gives_not_found PASSED               [ 55%]
+tests/test_tools.py::test_read_note_and_errors PASSED                    [ 58%]
+tests/test_tools.py::test_check_vault_reports_problems PASSED            [ 62%]
+tests/test_tools.py::test_section_with_greater_than_sign_is_kept PASSED  [ 65%]
+tests/test_vault.py::test_properties_and_links_are_read PASSED           [ 68%]
+tests/test_vault.py::test_service_folders_and_templates_are_skipped PASSED [ 72%]
+tests/test_vault.py::test_path_outside_vault_is_rejected[../../etc/passwd] PASSED [ 75%]
+tests/test_vault.py::test_path_outside_vault_is_rejected[/etc/passwd] PASSED [ 79%]
+tests/test_vault.py::test_path_outside_vault_is_rejected[\u0424\u0440\u0443\u043a\u0442\u0438/../../secret] PASSED [ 82%]
+tests/test_vault.py::test_path_outside_vault_is_rejected[_templates/\u041d\u043e\u0442\u0430\u0442\u043a\u0430] PASSED [ 86%]
+tests/test_vault.py::test_path_outside_vault_is_rejected[.obsidian/app.json] PASSED [ 89%]
+tests/test_vault.py::test_note_is_found_by_title PASSED                  [ 93%]
+tests/test_vault.py::test_split_by_headings PASSED                       [ 96%]
+tests/test_vault.py::test_long_section_is_split_on_paragraphs PASSED     [100%]
+
+============================== 29 passed in 0.32s ==============================

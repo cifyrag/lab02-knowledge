@@ -1,0 +1,4 @@
+Бази знань не містить інформації про те, як працює алгоритм консенсусу Paxos.
+
+[rag] LLM calls: 1, embedding calls: 1, time: 3.11 s
+result saved: traces/rag_20261126_182512.json

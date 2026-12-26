@@ -1,0 +1,21 @@
+$ uv run python -m eval.citations results/trace_examples/t1_compare_sharding.json
+{
+  "cited": 10,
+  "valid": 10,
+  "invalid": [],
+  "grounded": true
+}
+$ uv run python -m eval.citations results/trace_examples/t2_compare_replication.json
+{
+  "cited": 7,
+  "valid": 7,
+  "invalid": [],
+  "grounded": true
+}
+$ uv run python -m eval.citations results/trace_examples/t3_paxos_out_of_base.json
+{
+  "cited": 1,
+  "valid": 1,
+  "invalid": [],
+  "grounded": true
+}

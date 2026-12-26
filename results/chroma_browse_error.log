@@ -1,0 +1,11 @@
+$ uv run chroma browse obsidian_kb --path ./chroma_data
+┌  Browsing Chroma Collection: obsidian_kb ───────────────┐
+│    ID              Document                     Metadata│
+└──────  (Error) Failed to load records  (Esc) Quit ──────┘
+
+# Діагностика: chroma browse (Rust-клієнт CLI 1.4.4 з пакета chromadb 1.5.9) читає записи
+# запитом POST /api/v2/.../collections/{id}/search. Локальний сервер (chroma run) відповідає:
+ERROR response failed, classification: Status code: 501 Not Implemented
+  http.method: POST, http.route: /api/v2/tenants/{tenant}/databases/{database}/collections/{collection_id}/search
+# Так само падає browse для щойно створеної колекції без тегів і без cosine, тобто причина
+# не в даних. Замість chroma browse колекцію переглянуто командою uv run python -m kb.browse.

@@ -1,0 +1,20 @@
+$ uv run python -m kb.browse -n 6
+collection: obsidian_kb  records: 68  space: cosine  metadata: {'embedder': 'gemini-embedding-001:768'}
+CAP і узгодженість/ACID і BASE.md::0
+    section: Що означає ACID? | tags: ['узгодженість', 'acid-base'] | dim: 768
+    ACID — чотири гарантії транзакції бази даних: атомарність (A
+CAP і узгодженість/ACID і BASE.md::1
+    section: Що означає BASE? | tags: ['узгодженість', 'acid-base'] | dim: 768
+    BASE — підхід до проєктування розподілених систем, назва яко
+CAP і узгодженість/ACID і BASE.md::2
+    section: Чому розподілені транзакції ACID знижують доступність? | tags: ['узгодженість', 'acid-base'] | dim: 768
+    Розподілена транзакція ACID, що охоплює кілька баз даних чер
+CAP і узгодженість/ACID і BASE.md::3
+    section: Коли доречний ACID, а коли BASE? | tags: ['узгодженість', 'acid-base'] | dim: 768
+    ACID доречний, коли порушення інваріанта коштує дорожче за в
+CAP і узгодженість/PACELC.md::0
+    section: Що стверджує PACELC? | tags: ['узгодженість', 'pacelc'] | dim: 768
+    PACELC — формулювання Деніела Абаді, яке доповнює теорему CA
+CAP і узгодженість/PACELC.md::1
+    section: Чому без розділення мережі доводиться обирати між затримкою і узгодженістю? | tags: ['узгодженість', 'pacelc'] | dim: 768
+    Вибір між затримкою і узгодженістю без розділення мережі вин

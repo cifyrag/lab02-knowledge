@@ -1,0 +1,152 @@
+{
+ "1_oneshot": {
+  "llm": 1,
+  "emb": 0,
+  "sec": 7.04,
+  "cited": 0,
+  "valid": 0,
+  "exact": 0,
+  "steps": null,
+  "chars": 2434
+ },
+ "1_rag": {
+  "llm": 1,
+  "emb": 1,
+  "sec": 1.62,
+  "cited": 2,
+  "valid": 2,
+  "exact": 1,
+  "steps": null,
+  "chars": 205
+ },
+ "1_agent": {
+  "llm": 2,
+  "emb": 1,
+  "sec": 6.72,
+  "cited": 4,
+  "valid": 4,
+  "exact": 4,
+  "steps": 2,
+  "chars": 434
+ },
+ "2_oneshot": {
+  "llm": 1,
+  "emb": 0,
+  "sec": 9.32,
+  "cited": 0,
+  "valid": 0,
+  "exact": 0,
+  "steps": null,
+  "chars": 4394
+ },
+ "2_rag": {
+  "llm": 1,
+  "emb": 1,
+  "sec": 5.23,
+  "cited": 1,
+  "valid": 1,
+  "exact": 1,
+  "steps": null,
+  "chars": 252
+ },
+ "2_agent": {
+  "llm": 2,
+  "emb": 1,
+  "sec": 10.54,
+  "cited": 4,
+  "valid": 4,
+  "exact": 4,
+  "steps": 2,
+  "chars": 942
+ },
+ "3_oneshot": {
+  "llm": 1,
+  "emb": 0,
+  "sec": 9.76,
+  "cited": 0,
+  "valid": 0,
+  "exact": 0,
+  "steps": null,
+  "chars": 4398
+ },
+ "3_rag": {
+  "llm": 1,
+  "emb": 1,
+  "sec": 4.51,
+  "cited": 4,
+  "valid": 4,
+  "exact": 4,
+  "steps": null,
+  "chars": 727
+ },
+ "3_agent": {
+  "llm": 2,
+  "emb": 1,
+  "sec": 6.53,
+  "cited": 4,
+  "valid": 4,
+  "exact": 4,
+  "steps": 2,
+  "chars": 820
+ },
+ "4_oneshot": {
+  "llm": 1,
+  "emb": 0,
+  "sec": 7.4,
+  "cited": 0,
+  "valid": 0,
+  "exact": 0,
+  "steps": null,
+  "chars": 4867
+ },
+ "4_rag": {
+  "llm": 1,
+  "emb": 1,
+  "sec": 3.11,
+  "cited": 0,
+  "valid": 0,
+  "exact": 0,
+  "steps": null,
+  "chars": 77
+ },
+ "4_agent": {
+  "llm": 8,
+  "emb": 7,
+  "sec": 17.3,
+  "cited": 1,
+  "valid": 1,
+  "exact": 1,
+  "steps": 8,
+  "chars": 220
+ },
+ "5_oneshot": {
+  "llm": 1,
+  "emb": 0,
+  "sec": 2.88,
+  "cited": 0,
+  "valid": 0,
+  "exact": 0,
+  "steps": null,
+  "chars": 268
+ },
+ "5_rag": {
+  "llm": 1,
+  "emb": 1,
+  "sec": 5.45,
+  "cited": 1,
+  "valid": 1,
+  "exact": 1,
+  "steps": null,
+  "chars": 190
+ },
+ "5_agent": {
+  "llm": 2,
+  "emb": 1,
+  "sec": 9.48,
+  "cited": 2,
+  "valid": 2,
+  "exact": 2,
+  "steps": 2,
+  "chars": 425
+ }
+}
